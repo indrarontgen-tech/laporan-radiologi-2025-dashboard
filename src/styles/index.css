@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body { @apply bg-slate-50 text-slate-800; }
+.card { @apply bg-white shadow rounded-xl p-4; }
+.sidebar { @apply bg-white/80 backdrop-blur p-4 rounded-xl shadow h-full; }
